@@ -50,7 +50,7 @@ The dataset includes detailed election data such as:
 - Drill-through option for **detailed candidate-level analysis**  
 
 📷 **Dashboard Preview:**  
-![Overview Analysis](Screenshot%20(9).png)  
+![Overview Analysis](https://github.com/Jeelpatel192/India-General-Election-2024-Analysis/blob/main/Images/Overview_Analysis.png)  
 
 ---
 
@@ -61,7 +61,7 @@ The dataset includes detailed election data such as:
 - Quick insights into **regional strongholds**  
 
 📷 **Dashboard Preview:**  
-![State Demographics](Screenshot%20(10).png)  
+![State Demographics](https://github.com/Jeelpatel192/India-General-Election-2024-Analysis/blob/main/Images/State_Demog_Analysis.png)  
 
 ---
 
@@ -72,7 +72,7 @@ The dataset includes detailed election data such as:
 - Grid view of winning parties and candidates by state  
 
 📷 **Dashboard Preview:**  
-![Political Landscape by State](Screenshot%20(12).png)  
+![Political Landscape by State](https://github.com/Jeelpatel192/India-General-Election-2024-Analysis/blob/main/Images/Political_Landscape_by_State.png)  
 
 ---
 
@@ -83,7 +83,7 @@ The dataset includes detailed election data such as:
 - **Victory margin analysis** for competitive races  
 
 📷 **Dashboard Preview:**  
-![Constituency Analysis](Screenshot%20(13).png)  
+![Constituency Analysis](https://github.com/Jeelpatel192/India-General-Election-2024-Analysis/blob/main/Images/Const_Analysis.png)  
 
 ---
 
@@ -94,7 +94,7 @@ The dataset includes detailed election data such as:
 - Export functionality for external use  
 
 📷 **Dashboard Preview:**  
-![Details Grid](Screenshot%20(14).png)  
+![Details Grid](https://github.com/Jeelpatel192/India-General-Election-2024-Analysis/blob/main/Images/Details_Grid.png)  
 
 ---
 
