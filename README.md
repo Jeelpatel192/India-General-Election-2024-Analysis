@@ -1,4 +1,4 @@
-# 🇮🇳 India General Election Results – 2024  
+# India General Election Results – 2024  
 
 ## 📌 Project Overview  
 The **India General Election 2024** was one of the world’s largest democratic exercises, with millions of votes cast across thousands of constituencies. Analyzing this massive dataset can provide **valuable insights** into voting patterns, party performance, and regional strongholds.  
