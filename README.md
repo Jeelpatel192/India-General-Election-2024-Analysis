@@ -98,16 +98,6 @@ The dataset includes detailed election data such as:
 
 ---
 
-### 6. 🖥 Landing Page  
-- Centralized navigation to all dashboards  
-- **User-friendly UI** with icons and interactive buttons  
-- Designed for smooth **end-to-end exploration**  
-
-📷 **Dashboard Preview:**  
-![Landing Page](Screenshot%20(15).png)  
-
----
-
 ## 🔑 Key Visualizations  
 - **Cards** → High-level KPIs (total seats, vote share, winning alliances)  
 - **Maps** → State-wise and constituency-level results  
